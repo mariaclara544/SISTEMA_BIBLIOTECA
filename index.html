@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sistema de Biblioteca</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<span class="pill">PROJETO • 2026</span>
+<h1>Sistema de Biblioteca</h1>
+<p class="sub">“Cada livro abre uma nova possibilidade.”</p>
+</header>
+
+<form id="login">
+<label>Perfil
+<select id="perfil"><option value="leitor">Leitor</option><option value="funcionario">Funcionário</option><option value="gerente">Gerente</option></select></label>
+<label>Nome<input id="nome" required maxlength="40" placeholder="Seu nome"></label>
+<label id="nascW">Data de nascimento<input id="nasc" type="date"></label>
+<button type="submit">Entrar</button>
+</form>
+
+<main id="app" hidden>
+<div class="bar">
+<span><b id="who"></b></span>
+<span><button class="ghost" data-act="tema">Tema</button> <button class="ghost" data-act="sair">Sair</button></span>
+</div>
+<nav id="tabs"></nav>
+<section id="panel"></section>
+</main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
